@@ -1,0 +1,20 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT COALESCE(SUM(size_bytes), 0) FROM cover_images WHERE user_id = ?",
+  "describe": {
+    "columns": [
+      {
+        "name": "COALESCE(SUM(size_bytes), 0)",
+        "ordinal": 0,
+        "type_info": "Int"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "19065ac63177a8e76ffbc81df2620123d9f31175e51115020b8fd04390fa1c61"
+}

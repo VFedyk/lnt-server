@@ -1,0 +1,20 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                INSERT INTO sync_events\n                    (user_id, device_id, domain, entity_id, payload, client_ts, server_ts)\n                VALUES (?, ?, ?, ?, ?, ?, ?)\n                RETURNING seq\n                ",
+  "describe": {
+    "columns": [
+      {
+        "name": "seq",
+        "ordinal": 0,
+        "type_info": "Int64"
+      }
+    ],
+    "parameters": {
+      "Right": 7
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "19a78dbb4d361281967cbc3e0a24dc2453e193bccb9eb288ad013bbe811413ac"
+}
