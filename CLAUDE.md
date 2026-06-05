@@ -83,6 +83,7 @@ Event pull is **paginated**: `GET /events?since=<seq>&limit=<n>` (default 1000, 
 
 Event `domain` values:
 - `review_log`, `term_status_log` — append-only; client applies with `ConflictAlgorithm.ignore`
+- `review_card` — FSRS card state (next_due, card_data); LWW upsert
 - `term`, `text`, `collection`, `language` — LWW upserts (payload = full record)
 - `cover_image_ref` — announces an image hash the server should expect
 
